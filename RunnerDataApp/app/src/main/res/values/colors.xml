@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_black">#000000</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="surface_light">#2C2C2C</color>
+
+    <color name="primary_orange">#FF6D00</color>
+    <color name="primary_orange_variant">#E65100</color>
+    <color name="secondary_teal">#00BFA5</color>
+
+    <color name="error_red">#CF6679</color>
+    <color name="stop_red">#D32F2F</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="divider_color">#333333</color>
+
+    <color name="purple_200">@color/primary_orange</color>
+    <color name="purple_500">@color/primary_orange</color>
+    <color name="purple_700">@color/primary_orange_variant</color>
+    <color name="teal_200">@color/secondary_teal</color>
+    <color name="teal_700">@color/secondary_teal</color>
+    <color name="black">@color/background_black</color>
+    <color name="white">@color/text_primary</color>
+</resources>

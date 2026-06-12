@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/workout_detail_nav_graph"
+    app:startDestination="@id/statsFragment">
+
+    <fragment
+        android:id="@+id/statsFragment"
+        android:name="com.example.runnerdata.ui.workoutDetails.detailChild.Stats.DetailStatsFragment"
+        android:label="Stats"
+        tools:layout="@layout/fragment_detail_stats" />
+    <fragment
+        android:id="@+id/chartsFragment"
+        android:name="com.example.runnerdata.ui.workoutDetails.detailChild.Charts.DetailChartsFragment"
+        android:label="Charts"
+        tools:layout="@layout/fragment_detail_charts" />
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.example.runnerdata.ui.workoutDetails.detailChild.Map.DetailMapFragment"
+        android:label="Map"
+        tools:layout="@layout/fragment_detail_map" />
+</navigation>
